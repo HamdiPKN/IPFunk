@@ -45,9 +45,7 @@ https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/
 
 #EXTINF:-1 group-title="Film",FilmRise Free Movies
 https://d3is52sgpnlx4c.cloudfront.net/10901/88885512/hls/master.m3u8?withResolution=true&ads.xumo_channelId=88885512&ads.csid=viziowatchfree_us_filmrisefreemovies_ssai&ads.caid=FilmRiseFreeMovies&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=%7bWIDTH%7d&ads._fw_player_height=%7bHEIGHT%7d&ads._fw_is_lat=%7bLMT%7d&ads._fw_us_privacy=%7bUSPRIVACY%7d&ads._fw_coppa=0&ads._fw_app_bundle=%7bAPP_BUNDLE%7d&ads._fw_content_category=IAB1-5&ads._fw_content_genre=movies&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=%7bDEVICE_MAKE%7d&ads._fw_device_model=%7bDEVICE_MODEL%7d&ads._fw_devicetype=%7bDEVICE_TYPE%7d&ads.domain=%7bDOMAIN%7d&ads.gpp=%7bGPP%7d&ads.gpp_sid=%7bGPP_SID%7d&ads._fw_h_x_country=US&ads.appName=%7bAPP_NAME%7d&ads.xumo_contentId=260&ads.xumo_contentName=FilmRiseFreeMovies&ads.xumo_providerId=260&ads.xumo_providerName=FilmRise&ads.channelId=88885512&ads.xumo_channelName=FilmRiseFreeMovies&ads._fw_content_programmer_brand=FilmRiseFreeMovies&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.xumo_ifa=%7bADID%7d&ads.xumo_ifaType=%7bIFATYPE%7d&ads._fw_app_store_url=%7bAPP_STORE_URL%7d&ads.appVersion=%7bAPP_VERSION%7d&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6MjkyMDk1NjY0MX0
-
-#EXTINF:-1 group-title="Film" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6D30170C-D7B3-46A2-8C1F-302D8399F44D/3-1x1.png",Free Movies Plus
-https://s8host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config10/e1074d51-e146-4054-af60-8179449c237c/36-90-1020.m3u8?ads.cdnhost=s8host2.localnow.api.cms.amdvids.com&ads.playbackid=6D30170C-D7B3-46A2-8C1F-302D8399F44D&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=6D30170C-D7B3-46A2-8C1F-302D8399F44D&ads.n4=content_name&ads.v4=Free%20Movies%20Plus&ads.n21=channel_corp&ads.v21=OTT%20Studio%20LLC.&ads.n22=device_make&ads.v22=&ads.n23=url&ads.v23=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n24=channel_id&ads.v24=6D30170C-D7B3-46A2-8C1F-302D8399F44D&ads.n25=content_custom_3_param&ads.v25=channel&ads.n26=content_producer_name&ads.v26=OTT%20Studio%20LLC.&ads.n27=cust_devicename&ads.v27=desktop_web&ads.n28=channel_genre&ads.v28=Entertainment&ads.n29=h&ads.v29=1080&ads.n30=content_custom_2_param&ads.v30=AMDB013395&ads.n31=us_privacy&ads.v31=1YNY&ads.n32=did&ads.v32=&ads.n33=gpp_sid&ads.v33=&ads.n34=device_model&ads.v34=&ads.n35=device_type&ads.v35=&ads.n36=app_bundle&ads.v36=&ads.n37=channel_rating&ads.v37=TV-PG&ads.n38=w&ads.v38=1920&ads.n39=channel_title&ads.v39=Free%20Movies%20Plus&ads.n40=channel_company_id&ads.v40=AMDP500517&ads.n41=channel_brand_id&ads.v41=AMDB013395&ads.n42=app_version&ads.v42=0.0.0&ads.n43=channel_name&ads.v43=Free%20Movies%20Plus&ads.n44=dnt&ads.v44=&ads.n45=ua&ads.v45=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n46=pos&ads.v46=midroll&ads.n47=gpp&ads.v47=&ads.n48=channel_language&ads.v48=en&ads.n49=network_name&ads.v49=free-movies-plus&ads.n50=content_type&ads.v50=channel&ads.n51=app_name&ads.v51=&ads.n52=content_custom_1_param&ads.v52=6D30170C-D7B3-46A2-8C1F-302D8399F44D&ads.n53=ifa_type&ads.v53=&ads.n54=channel_ext_id&ads.v54=&ads.n55=content_provider&ads.v55=free-movies-plus&ads.n56=ip&ads.v56=86.48.9.131&ads.n57=content_livestream&ads.v57=1&ads.n58=app_store_url&ads.v58=
+
 
 #EXTINF:-1 group-title="Film",FilmRise Horror
 https://d3is52sgpnlx4c.cloudfront.net/10901/88885514/hls/master.m3u8?withResolution=true&ads.xumo_channelId=88885514&ads.csid=viziowatchfree_us_filmrisehorror_ssai&ads.caid=FilmRiseHorror&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=%7bWIDTH%7d&ads._fw_player_height=%7bHEIGHT%7d&ads._fw_is_lat=%7bLMT%7d&ads._fw_us_privacy=%7bUSPRIVACY%7d&ads._fw_coppa=0&ads._fw_app_bundle=%7bAPP_BUNDLE%7d&ads._fw_content_category=IAB1-5&ads._fw_content_genre=movies&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=%7bDEVICE_MAKE%7d&ads._fw_device_model=%7bDEVICE_MODEL%7d&ads._fw_devicetype=%7bDEVICE_TYPE%7d&ads.domain=%7bDOMAIN%7d&ads.gpp=%7bGPP%7d&ads.gpp_sid=%7bGPP_SID%7d&ads._fw_h_x_country=US&ads.appName=%7bAPP_NAME%7d&ads.xumo_contentId=260&ads.xumo_contentName=FilmRiseHorror&ads.xumo_providerId=260&ads.xumo_providerName=FilmRise&ads.channelId=88885514&ads.xumo_channelName=FilmRiseHorror&ads._fw_content_programmer_brand=FilmRiseHorror&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.xumo_ifa=%7bADID%7d&ads.xumo_ifaType=%7bIFATYPE%7d&ads._fw_app_store_url=%7bAPP_STORE_URL%7d&ads.appVersion=%7bAPP_VERSION%7d&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6Mjk4NDk5NzEzOH0
@@ -89,10 +87,7 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00735-videosolutionsa-watch4movies-
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00771-kochfilmsgerman-moviedome-xiaomi/playlist.m3u8
 
 #EXTINF:-1 group-title="Film",Alberto Sordi & Co (720p)
-https://253cf8b2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X1Jpc2F0ZWFsbGl0YWxpYW5hX0hMUw/playlist.m3u8
-
-#EXTINF:-1 group-title="Film",Bang Bang TV
-https://streams.sofast.tv/ptnr-yupptv/title-BANG-BANG-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a98fce2-bf4c-4bfb-91f4-c43851bb3801/manifest.m3u8
+https://253cf8b2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X1Jpc2F0ZWFsbGl0YWxpYW5hX0hMUw/playlist.m3u8
 
 #EXTINF:-1 group-title="Film",Alice Movies
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991300
@@ -132,36 +127,22 @@ https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Film" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/81229C1A-6D45-43AB-8E20-6991B800F08D/3-1x1.png",Shout! Movies
 https://s10host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/playlist.m3u8?ads.cdnhost=s10host5.localnow.api.cms.amdvids.com&ads.playbackid=81229C1A-6D45-43AB-8E20-6991B800F08D&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=81229C1A-6D45-43AB-8E20-6991B800F08D&ads.n4=content_name&ads.v4=Shout%21%20Movies&ads.n21=channel_rating&ads.v21=TV-PG&ads.n22=app_bundle&ads.v22=&ads.n23=channel_genre&ads.v23=Recommended&ads.n24=device_make&ads.v24=&ads.n25=ifa_type&ads.v25=&ads.n26=channel_ext_id&ads.v26=&ads.n27=us_privacy&ads.v27=1YNY&ads.n28=dnt&ads.v28=&ads.n29=channel_id&ads.v29=81229C1A-6D45-43AB-8E20-6991B800F08D&ads.n30=channel_company_id&ads.v30=AMDP500152&ads.n31=url&ads.v31=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n32=w&ads.v32=1920&ads.n33=content_producer_name&ads.v33=Shout%21%20Factory%20LLC&ads.n34=content_type&ads.v34=channel&ads.n35=channel_title&ads.v35=Shout%21%20Movies&ads.n36=pos&ads.v36=midroll&ads.n37=channel_brand_id&ads.v37=AMDB013648&ads.n38=did&ads.v38=&ads.n39=content_custom_3_param&ads.v39=channel&ads.n40=ua&ads.v40=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n41=content_custom_2_param&ads.v41=AMDB013648&ads.n42=content_livestream&ads.v42=1&ads.n43=gpp&ads.v43=&ads.n44=content_provider&ads.v44=shout-movies&ads.n45=device_type&ads.v45=&ads.n46=content_custom_1_param&ads.v46=81229C1A-6D45-43AB-8E20-6991B800F08D&ads.n47=channel_name&ads.v47=Shout%21%20Movies&ads.n48=app_store_url&ads.v48=&ads.n49=gpp_sid&ads.v49=&ads.n50=app_name&ads.v50=&ads.n51=ip&ads.v51=86.48.9.131&ads.n52=channel_corp&ads.v52=Shout%21%20Factory%20LLC&ads.n53=channel_language&ads.v53=en&ads.n54=app_version&ads.v54=0.0.0&ads.n55=h&ads.v55=1080&ads.n56=network_name&ads.v56=shout-movies&ads.n57=cust_devicename&ads.v57=desktop_web&ads.n58=device_model&ads.v58=
-
-#EXTINF:-1 group-title="Film",Sparkle Movies (DK)
-https://candlelightmedia-sparklemovies-1-dk.lg.wurl.tv/playlist.m3u8
+
 
 #EXTINF:-1 group-title="Film",Sparkle Movies (AU)
 https://candlelightmedia-sparklemovies-1-au.lg.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Film",FilmGold (1080p)
-https://mainstreamfilmgold-rakuten.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="Film",FilmRise DeGrassi la nouvelle génération
-https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883113
-
-#EXTINF:-1 group-title="Film",Icon Film Classics (GB)
-https://iconfilmsdistribution-iconfilmchannelclassics-1-gb.lg.wurl.tv/playlist.m3u8
+https://mainstreamfilmgold-rakuten.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Film" tvg-logo="https://i.ibb.co/3v8W06Q/rakutenfilms.png",RAKUTEN COMEDY FILMS
 https://cc9f70371e7144e7acae4de8b5832d7a.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6183/master.m3u8
 
 #EXTINF:-1 group-title="Film" tvg-logo="https://i.ibb.co/3v8W06Q/rakutenfilms.png",RAKUTEN DRAMA FILMS
-https://f396f4db84a54f7bb496b2541477b626.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6095/master.m3u8
-
-#EXTINF:-1 group-title="Film",Rakuten Family
-https://48faa1daf24549fab34594bc5bdd99f2.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6213/master.m3u8
+https://f396f4db84a54f7bb496b2541477b626.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6095/master.m3u8
 
 #EXTINF:-1 group-title="Film" tvg-logo="https://i.ibb.co/3v8W06Q/rakutenfilms.png",RAKUTEN TOP FILMS
-https://93ed06eba1ef4cf783b66dc6ea7c4f28.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5986/master.m3u8
-
-#EXTINF:-1 group-title="Film",RAKUTEN TOP FILMS TV
-https://01ac9352fbfa4204998783d41f9b1a2e.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6068/master.m3u8
+https://93ed06eba1ef4cf783b66dc6ea7c4f28.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5986/master.m3u8
 
 #EXTINF:-1 group-title="Film",Rakuten TV Viki Europe (720p)
 https://newidco-rakutenviki-2-eu.rakuten.wurl.tv/playlist.m3u8
@@ -200,23 +181,14 @@ https://run-th-br-lgchannels.otteravision.com/run/th_br/th_br.m3u8
 https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
 
 #EXTINF:-1 group-title="Film",Rifftrax
-https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991106
-
-#EXTINF:-1 group-title="Film",Extrema TV (720p)
-https://www.livestreamcdn.net:444/ExtremaTV/ExtremaTV/playlist.m3u8
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991106
 
 #EXTINF:-1 group-title="Film",LoL TV
-https://streams2.sofast.tv/ptnr-yupptv/title-LOL-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fc63d5fd-b50e-4d3e-abdf-697d9b6cbf70/manifest.m3u8
-
-#EXTINF:-1 group-title="Film",Jupiter TV
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c7e85b21-ea01-42b4-85db-15dcfec98942/manifest.m3u8
+https://streams2.sofast.tv/ptnr-yupptv/title-LOL-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fc63d5fd-b50e-4d3e-abdf-697d9b6cbf70/manifest.m3u8
 
 #EXTINF:-1 group-title="Film",Noovo Cinéma (1080p)
 https://dk4ogs46bjxcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xr1ct045l70mz/Noovo_Cinema.m3u8
-
-#EXTINF:-1 group-title="Film" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/8CA12BB0-5B8F-4696-9B09-42C1D0D4F366/3-1x1.png",Pure Flix TV
-https://s10host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/playlist.m3u8?ads.cdnhost=s10host5.localnow.api.cms.amdvids.com&ads.playbackid=8CA12BB0-5B8F-4696-9B09-42C1D0D4F366&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=8CA12BB0-5B8F-4696-9B09-42C1D0D4F366&ads.n4=content_name&ads.v4=Pure%20Flix%20TV&ads.n21=channel_language&ads.v21=en&ads.n22=channel_name&ads.v22=Pure%20Flix%20TV&ads.n23=content_type&ads.v23=channel&ads.n24=gpp_sid&ads.v24=&ads.n25=content_producer_name&ads.v25=GAC%20Media%20LLC&ads.n26=device_model&ads.v26=&ads.n27=cust_devicename&ads.v27=desktop_web&ads.n28=device_make&ads.v28=&ads.n29=content_custom_1_param&ads.v29=8CA12BB0-5B8F-4696-9B09-42C1D0D4F366&ads.n30=app_bundle&ads.v30=&ads.n31=url&ads.v31=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n32=did&ads.v32=&ads.n33=channel_rating&ads.v33=TV-PG&ads.n34=app_version&ads.v34=0.0.0&ads.n35=app_store_url&ads.v35=&ads.n36=pos&ads.v36=midroll&ads.n37=dnt&ads.v37=&ads.n38=w&ads.v38=1920&ads.n39=network_name&ads.v39=pure-flix-tv&ads.n40=channel_ext_id&ads.v40=&ads.n41=ip&ads.v41=86.48.9.131&ads.n42=channel_genre&ads.v42=Family%20and%20Faith&ads.n43=content_custom_2_param&ads.v43=AMDB013674&ads.n44=channel_company_id&ads.v44=AMDP500566&ads.n45=h&ads.v45=1080&ads.n46=channel_brand_id&ads.v46=AMDB013674&ads.n47=channel_id&ads.v47=8CA12BB0-5B8F-4696-9B09-42C1D0D4F366&ads.n48=device_type&ads.v48=&ads.n49=us_privacy&ads.v49=1YNY&ads.n50=ifa_type&ads.v50=&ads.n51=gpp&ads.v51=&ads.n52=content_custom_3_param&ads.v52=channel&ads.n53=content_provider&ads.v53=pure-flix-tv&ads.n54=channel_title&ads.v54=Pure%20Flix%20TV&ads.n55=app_name&ads.v55=&ads.n56=channel_corp&ads.v56=GAC%20Media%20LLC&ads.n57=content_livestream&ads.v57=1&ads.n58=ua&ads.v58=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36
-
+
 #EXTINF:-1 group-title="Film",Spark TV Light & Love
 https://2a41c39edb1543cd889f15c01c180124.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Vizio_SparkTV/playlist.m3u8?ads.wurl_channel=939&ads.wurl_name=SparkTV&ads.coppa=0&ads.psid=%7bADID%7d&ads.targetopt=%7bTARGETOPT%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.ifa_type=%7bIFATYPE%7d&ads.lmt=%7bLMT%7d&ads.app_bundle=%7bAPP_BUNDLE%7d&ads.app_name=%7bAPP_NAME%7d&ads.app_store_url=%7bAPP_STORE_URL%7d&ads.url=%7bDOMAIN%7d&ads.w=%7bWIDTH%7d&ads.h=%7bHEIGHT%7d&ads.device_make=%7bDEVICE_MAKE%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzk5MzY0NDY4N30
 
@@ -228,9 +200,7 @@ https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
 
 #EXTINF:-1 tvg-id="90sThrowback.us@SD" tvg-logo="https://i.imgur.com/KoGko6M.png" group-title="Film",90s Throwback
 https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
-
-#EXTINF:-1 tvg-id="90210.de@DACH" tvg-logo="https://images.pluto.tv/channels/65a67dd13af63d0008257f17/colorLogoPNG.png" group-title="Film",90210
-https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8
+
 
 #EXTINF:-1 tvg-id="BETPlutoTV.de@GB" tvg-logo="https://images.pluto.tv/channels/604f8f8622166000071a929f/colorLogoPNG.png" group-title="Film",BET Pluto TV
 https://jmp2.uk/plu-604f8f8622166000071a929f.m3u8
@@ -244,34 +214,7 @@ https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8
 #EXTINF:-1 tvg-id="CCPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG.png" group-title="Film",CC Pluto TV
 https://jmp2.uk/plu-5d4947590ba40f75dc29c26b.m3u8
 
-=====Lagu=====
-
-#EXTINF:-1 tvg-id="MTVPlutoTV.us@BR" tvg-logo="https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png" group-title="Lagu",MTV Pluto TV
-https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8
-
-#EXTINF:-1 group-title="Lagu",(AT) Krone Hit
-http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist.m3u8
-
-
-=====Pengetahuan=====
-
-#EXTINF:-1 group-title="Pengetahuan",LOVE THE PLANET 
-https://amg01821-lovetvchannels-lovetheplanetsp-tivify-tivify-vycsr.amagi.tv/1080p/index.m3u8
-
-#EXTINF:-1 group-title="Pengetahuan",WILD EARTH
-https://wildearth-plex.amagi.tv/masterR432p.m3u8
-
-#EXTINF:-1 group-title="Pengetahuan",AWE Encore (720p)
-https://aweencore-vizio.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="Pengetahuan",BBC Bargain Hunt (US)
-https://bbc-studios-bargainhunt-1-us.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="Pengetahuan",BBC Earth
-https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8?app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&dnt=%7bDNT%7d&did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&coppa=%7bCOPPA%7d&skip=%7bSKIPPABLE%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDIxMzkxODA5NX0
-
-#EXTINF:-1 group-title="Pengetahuan",Ax Men
-https://8d46229f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQXhNZW5fSExT/playlist.m3u8?ads.wurl_channel=998&ads.wurl_name=AxMen&ads.coppa=0&ads.psid=%7bADID%7d&ads.targetopt=%7bTARGETOPT%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.ifa_type=%7bIFATYPE%7d&ads.lmt=%7bLMT%7d&ads.app_bundle=%7bAPP_BUNDLE%7d&ads.app_name=%7bAPP_NAME%7d&ads.app_store_url=%7bAPP_STORE_URL%7d&ads.url=%7bDOMAIN%7d&ads.w=%7bWIDTH%7d&ads.h=%7bHEIGHT%7d&ads.device_make=%7bDEVICE_MAKE%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzQ1NjY3OTAzMX0
+==========
 
 #EXTINF:-1 group-title="Pengetahuan",Adventure Earth (720p)
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
@@ -283,10 +226,7 @@ https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
 https://travelxp-travelxp-1-nz.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Pengetahuan",Wonder
-https://lds-wonder-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lds-wonder-rakuten/CDN/master.m3u8
-
-#EXTINF:-1 group-title="Pengetahuan",SPIEGEL.TV
-https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/ffe8ca04-818d-11eb-908d-533d39655269/0/master.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=CH&vendor=samsung&ads%3Aapp_domain=%7BAPP_DOMAIN%7D&ads%3Aapp_name=%7BAPP_NAME%7D&coppa=1&ads%3Atcf=%7BTC_STRING%7D
+https://lds-wonder-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lds-wonder-rakuten/CDN/master.m3u8
 
 #EXTINF:-1 group-title="Pengetahuan",Homes Under Hammer (720p)
 https://all3media-homes-under-the-hammer-1-gb.rakuten.wurl.tv/playlist.m3u8
@@ -329,13 +269,7 @@ https://failarmy-international-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Lucu",Noovo Comédies (1080p)
 https://d2s8iafdyzconc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6x2p3ho0vw00a/Noovo_Comedies_Home.m3u8
 
-=====Olah Raga=====
-
-#EXTINF:-1 group-title="Olah Raga",Ace TV
-https://streams2.sofast.tv/WiseM3U8_30/sofast/cleanhls/master.m3u8
-
-#EXTINF:-1 group-title="Olah Raga",beIN SPORTS XTRA
-https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
+=====Olah Raga=====
 
 #EXTINF:-1 group-title="Olah Raga",Redbull tv
 https://rbmn-live.akamaized.net:443/hls/live/590964/BoRB-AT/master.m3u8
@@ -344,163 +278,5 @@ https://rbmn-live.akamaized.net:443/hls/live/590964/BoRB-AT/master.m3u8
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
 
 #EXTINF:-1 group-title="Olah Raga",Tennis Plus
-https://amg01935-amg01935c1-amgplt0020.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0020/playlist.m3u8
-
-#EXTINF:-1 group-title="Olah Raga",Chrono
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/manifest.m3u8
-
-
-=====LG_Channel=====
-
-#EXTINF:-1 group-title="LG_Channels MIX",5 Minute Crafts Spanish (AR)
-https://amg02051-soulpublishing-amg02051c3-lg-ar-583.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-lgar/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",123 Go Spanish (AR)
-https://amg02051-soulpublishing-amg02051c3-lg-ar-583.playouts.now.amagi.tv/playlist/amg02051-admecyltd-123gospanish-lgar/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_AU",Adventure Earth (AU)
-https://autentic-adventure-earth-1-au.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",Arirang K-pop
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=5468
-
-#EXTINF:-1 group-title="LG_Channels MIX",Autentic Travel (IE)
-https://autentic-autentictravel-1-ie.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",AWE
-https://awe-lg.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",CBS
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=5529
-
-#EXTINF:-1 group-title="LG_Channels MIX",Chili Alta Tensione
-https://chili-chili-alta-tensione-1-it.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",Chili Buonu more
-https://chili-chilibuonumore-1-it.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_IT",Chili Indimenticabili (IT)
-https://chili-chiliindimenticabili-1-it.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_IT",Chili Velvet (IT)
-https://chili-chilivelvet-1-it.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",Emotional
-https://zylo-emotional-lg.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",Fuel TV (MX)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvuses-lgmx/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",Haunt TV
-https://bamca-haunttv-lg.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",K-Star Golf
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=5498
-
-#EXTINF:-1 group-title="LG_Channels MIX",MovieDome Family
-https://kochmedia-moviedomefamily-lg.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",New Kid (MX)
-https://newidco-newkid-1-mx.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",Pop Flix (IE)
-https://signatureentertainment-popflix-1-ie.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",Running Man
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=5490
-
-#EXTINF:-1 group-title="LG_Channels MIX",Screamin
-https://zylo-screamin-lg.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",Show Champion
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=5464
-
-#EXTINF:-1 group-title="LG_Channels MIX",Sportsgrid
-https://sportsgrid-lg.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",Weekly Idol
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=5466
-
-#EXTINF:-1 group-title="LG_Channels MIX",Womens Network
-https://womensnetwork-lg.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="GERMAN_MIX",Charlie
-https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/bad234c1-7cd6-11eb-908d-533d39655269/0/master.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=DE&vendor=samsung&ads%3Aapp_domain=%7BAPP_DOMAIN%7D&ads%3Aapp_name=%7BAPP_NAME%7D&coppa=1&ads%3Atcf=%7BTC_STRING%7D
-
-#EXTINF:-1 group-title="LG_AT",Defa TV (AT)
-https://wdrmediagroup-defatv-1-at.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="GERMAN_MIX",Deluxe Deutschpop
-https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/95d6544c-4164-11ec-9c7c-2cf753b8a203/0/master.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=DE&vendor=samsung&ads%3Aapp_domain=%7BAPP_DOMAIN%7D&ads%3Aapp_name=%7BAPP_NAME%7D&coppa=1&ads%3Atcf=%7BTC_STRING%7D
-
-#EXTINF:-1 group-title="GERMAN_MIX",Deluxe Lounge HD
-https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/ec8e5c43-6fae-11eb-908d-533d39655269/0/master.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=DE&vendor=samsung&ads%3Aapp_domain=%7BAPP_DOMAIN%7D&ads%3Aapp_name=%7BAPP_NAME%7D&coppa=1&ads%3Atcf=%7BTC_STRING%7D
-
-#EXTINF:-1 group-title="GERMAN_MIX",Fabella
-https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/fca9f5ec-818e-11eb-908d-533d39655269/0/master.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=DE&vendor=samsung&ads%3Aapp_domain=%7BAPP_DOMAIN%7D&ads%3Aapp_name=%7BAPP_NAME%7D&coppa=1&ads%3Atcf=%7BTC_STRING%7D
-
-#EXTINF:-1 group-title="GERMAN_MIX",Fantasja
-https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/db0bd9b5-818e-11eb-908d-533d39655269/0/master.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=DE&vendor=samsung&ads%3Aapp_domain=%7BAPP_DOMAIN%7D&ads%3Aapp_name=%7BAPP_NAME%7D&coppa=1&ads%3Atcf=%7BTC_STRING%7D
-
-#EXTINF:-1 group-title="GERMAN_MIX",Himmlischeskino (DE)
-https://wdr-media-group-himmlischeskino-1-de.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_ESP",Infast (ES)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00861-terninternation-lifestylelatam-lges/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_CH",World of Free Sport (CH)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01866-mainstreammedia-worldoffreespor-lgch/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_Channels MIX",Xite Hits (UK)
-https://xite-hitsuk-lg.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_AU",AWE (AU)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00450-herringnetwork-awe-lgau/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_AU",Mech Plus (AU)
-https://mechtvltd-mechplus-1-au.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="GERMAN_MIX",Mtrsprt 1 (DE)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-lgde/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_AU",Teen Vee (AU) Geo
-https://amg02051-soulpublishing-amg02051c5-lg-au-305.playouts.now.amagi.tv/playlist/amg02051-amg02051c5-305/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_AU",Young Hollywood (AU)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00143-younghollywood-yunghollywd-lgau/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_ NORDIC SKANDINAV",History Hit (FI)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-historyhit-lgfi/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_ NORDIC SKANDINAV",Life Downunder (DK)
-https://wtfn-lifedownunder-2-dk.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_CH",Nature Time (CH)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01576-blueskyeenterta-naturetimeemea-lgch/playlist.m3u8
-
-#EXTINF:-1 group-title="ENGLAND_LG_GB",Brat TV (GB)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00350-bratstudio-brattv-lggb/playlist.m3u8
-
-#EXTINF:-1 group-title="ENGLAND_LG_GB",Filmzie (GB)
-https://filmzie-filmzie-1-gb.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="ENGLAND_LG_GB",So...Real (GB)
-https://all3media-soreal-1-gb.lg.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="ENGLAND_LG_GB",Timeline (GB)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-timeline-lggb/playlist.m3u8
-
-#EXTINF:-1 group-title="ENGLAND_LG_GB",Unbeaten (GB)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeatengb-lggb/playlist.m3u8
-
-#EXTINF:-1 group-title="LG_NL",Evolution Earth (NL)
-https://amg00276-aenetwork-amg00276c15-lg-nl-3757.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="USA_LG_USA",Baywatch (US)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00145-fremantlemedian-baywatch-lgus/playlist.m3u8
-
-#EXTINF:-1 group-title="USA_LG_USA",Cine Estrella (US)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-cineestrella-lgus/playlist.m3u8
-
-
+https://amg01935-amg01935c1-amgplt0020.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0020/playlist.m3u8
 
