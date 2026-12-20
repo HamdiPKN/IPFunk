@@ -395,10 +395,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvuses-lgmx/playli
 https://bamca-haunttv-lg.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="LG_Channels MIX",K-Star Golf
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=5498
-
-#EXTINF:-1 group-title="LG_Channels MIX",Life Downunder (IE)
-https://wtfn-lifedownunder-2-ie.lg.wurl.tv/playlist.m3u8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5498
 
 #EXTINF:-1 group-title="LG_Channels MIX",MovieDome Family
 https://kochmedia-moviedomefamily-lg.amagi.tv/playlist.m3u8
