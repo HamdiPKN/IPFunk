@@ -598,8 +598,7 @@ https://jmp2.uk/plu-67c63b90a20c0399a381b816.m3u8
 https://jmp2.uk/plu-5cf96b8f4f1ca3f0629f4bf1.m3u8
 #EXTINF:-1 tvg-id="",ION (720p)
 https://jmp2.uk/plu-65453f30085df200085883d8.m3u8
-#EXTINF:-1 tvg-id="JerseyShore.us@SD",Jersey Shore
-https://jmp2.uk/plu-609bfa51fbecc1000733152e.m3u8
+
 #EXTINF:-1 tvg-id="JudgeNosey.us@US",Judge Nosey
 https://jmp2.uk/plu-5e9decb953e157000752321c.m3u8
 #EXTINF:-1 tvg-id="KartoonChannel.us@SD",Kartoon Channel! (720p)
@@ -728,12 +727,10 @@ https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
 https://jmp2.uk/plu-636c2b3c55d2e700074105c4.m3u8
 #EXTINF:-1 tvg-id="PBSNature.us@SD",PBS Nature (720p)
 https://jmp2.uk/plu-640a64bd73e013000893d4e0.m3u8
-#EXTINF:-1 tvg-id="PeppaPig.us@SD",Peppa Pig
-https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8
+
 #EXTINF:-1 tvg-id="PerryMason.us@SD",Perry Mason
 https://jmp2.uk/plu-6197086891ddd4000739941a.m3u8
-#EXTINF:-1 tvg-id="PFLMMA.us@SD",PFL MMA
-https://jmp2.uk/plu-6334a574605f140007e233c4.m3u8
+
 #EXTINF:-1 tvg-id="PGATour.us@SD",PGA TOUR
 https://jmp2.uk/plu-5de94dacb394a300099fa22a.m3u8
 #EXTINF:-1 tvg-id="",Pickers & Pawn
@@ -922,8 +919,7 @@ https://jmp2.uk/plu-67c62ac2095aea2ec805eb34.m3u8
 https://jmp2.uk/plu-6792c30abc03978b9b8bb832.m3u8
 #EXTINF:-1 tvg-id="TheNewDetectives.us@US",The New Detectives
 https://jmp2.uk/plu-5aea40b35126c2157123aa64.m3u8
-#EXTINF:-1 tvg-id="ThePetCollective.us@US",The Pet Collective (720p)
-https://jmp2.uk/plu-5bb1ad55268cae539bcedb08.m3u8
+
 #EXTINF:-1 tvg-id="ThePriceIsRight.us@HD",The Price Is Right
 https://jmp2.uk/plu-643f035d5a0cd50008361534.m3u8
 #EXTINF:-1 tvg-id="ThePriceIsRightTheBarkerEra.us@SD",The Price Is Right: The Barker Era (720p)
