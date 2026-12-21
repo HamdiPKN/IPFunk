@@ -13,11 +13,8 @@ https://ktvlive.online/stream/hls/ch1.m3u8
 #EXTINF:-1 tvg-id="QuranTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" group-title="Religi",Quran
 https://ncdn.telewebion.ir/quran/live/playlist.m3u8
 
-#EXTINF:-1 group-title="Religi",Makkah
-https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
-
-#EXTINF:-1 group-title="Religi",Mecca
-https://media2.streambrothers.com:1936/8122/8122/chunklist_w914435776.m3u8
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD",Al Quran Al Kareem TV (720p)
+http://m.live.net.sa:1935/live/quran/gmswf.m3u8
 
 #EXTINF:-1 group-title="Religi",Sharjah Radio Quran
 https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
@@ -45,7 +42,8 @@ https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/
 
 #EXTINF:-1 group-title="Film",FilmRise Free Movies
 https://d3is52sgpnlx4c.cloudfront.net/10901/88885512/hls/master.m3u8?withResolution=true&ads.xumo_channelId=88885512&ads.csid=viziowatchfree_us_filmrisefreemovies_ssai&ads.caid=FilmRiseFreeMovies&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=%7bWIDTH%7d&ads._fw_player_height=%7bHEIGHT%7d&ads._fw_is_lat=%7bLMT%7d&ads._fw_us_privacy=%7bUSPRIVACY%7d&ads._fw_coppa=0&ads._fw_app_bundle=%7bAPP_BUNDLE%7d&ads._fw_content_category=IAB1-5&ads._fw_content_genre=movies&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=%7bDEVICE_MAKE%7d&ads._fw_device_model=%7bDEVICE_MODEL%7d&ads._fw_devicetype=%7bDEVICE_TYPE%7d&ads.domain=%7bDOMAIN%7d&ads.gpp=%7bGPP%7d&ads.gpp_sid=%7bGPP_SID%7d&ads._fw_h_x_country=US&ads.appName=%7bAPP_NAME%7d&ads.xumo_contentId=260&ads.xumo_contentName=FilmRiseFreeMovies&ads.xumo_providerId=260&ads.xumo_providerName=FilmRise&ads.channelId=88885512&ads.xumo_channelName=FilmRiseFreeMovies&ads._fw_content_programmer_brand=FilmRiseFreeMovies&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.xumo_ifa=%7bADID%7d&ads.xumo_ifaType=%7bIFATYPE%7d&ads._fw_app_store_url=%7bAPP_STORE_URL%7d&ads.appVersion=%7bAPP_VERSION%7d&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6MjkyMDk1NjY0MX0
-
+
+
 
 #EXTINF:-1 group-title="Film",FilmRise Horror
 https://d3is52sgpnlx4c.cloudfront.net/10901/88885514/hls/master.m3u8?withResolution=true&ads.xumo_channelId=88885514&ads.csid=viziowatchfree_us_filmrisehorror_ssai&ads.caid=FilmRiseHorror&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=%7bWIDTH%7d&ads._fw_player_height=%7bHEIGHT%7d&ads._fw_is_lat=%7bLMT%7d&ads._fw_us_privacy=%7bUSPRIVACY%7d&ads._fw_coppa=0&ads._fw_app_bundle=%7bAPP_BUNDLE%7d&ads._fw_content_category=IAB1-5&ads._fw_content_genre=movies&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=%7bDEVICE_MAKE%7d&ads._fw_device_model=%7bDEVICE_MODEL%7d&ads._fw_devicetype=%7bDEVICE_TYPE%7d&ads.domain=%7bDOMAIN%7d&ads.gpp=%7bGPP%7d&ads.gpp_sid=%7bGPP_SID%7d&ads._fw_h_x_country=US&ads.appName=%7bAPP_NAME%7d&ads.xumo_contentId=260&ads.xumo_contentName=FilmRiseHorror&ads.xumo_providerId=260&ads.xumo_providerName=FilmRise&ads.channelId=88885514&ads.xumo_channelName=FilmRiseHorror&ads._fw_content_programmer_brand=FilmRiseHorror&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.xumo_ifa=%7bADID%7d&ads.xumo_ifaType=%7bIFATYPE%7d&ads._fw_app_store_url=%7bAPP_STORE_URL%7d&ads.appVersion=%7bAPP_VERSION%7d&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6Mjk4NDk5NzEzOH0
@@ -87,7 +85,8 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00735-videosolutionsa-watch4movies-
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00771-kochfilmsgerman-moviedome-xiaomi/playlist.m3u8
 
 #EXTINF:-1 group-title="Film",Alberto Sordi & Co (720p)
-https://253cf8b2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X1Jpc2F0ZWFsbGl0YWxpYW5hX0hMUw/playlist.m3u8
+https://253cf8b2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X1Jpc2F0ZWFsbGl0YWxpYW5hX0hMUw/playlist.m3u8
+
 
 #EXTINF:-1 group-title="Film",Alice Movies
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991300
@@ -127,22 +126,27 @@ https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Film" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/81229C1A-6D45-43AB-8E20-6991B800F08D/3-1x1.png",Shout! Movies
 https://s10host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/playlist.m3u8?ads.cdnhost=s10host5.localnow.api.cms.amdvids.com&ads.playbackid=81229C1A-6D45-43AB-8E20-6991B800F08D&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=81229C1A-6D45-43AB-8E20-6991B800F08D&ads.n4=content_name&ads.v4=Shout%21%20Movies&ads.n21=channel_rating&ads.v21=TV-PG&ads.n22=app_bundle&ads.v22=&ads.n23=channel_genre&ads.v23=Recommended&ads.n24=device_make&ads.v24=&ads.n25=ifa_type&ads.v25=&ads.n26=channel_ext_id&ads.v26=&ads.n27=us_privacy&ads.v27=1YNY&ads.n28=dnt&ads.v28=&ads.n29=channel_id&ads.v29=81229C1A-6D45-43AB-8E20-6991B800F08D&ads.n30=channel_company_id&ads.v30=AMDP500152&ads.n31=url&ads.v31=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n32=w&ads.v32=1920&ads.n33=content_producer_name&ads.v33=Shout%21%20Factory%20LLC&ads.n34=content_type&ads.v34=channel&ads.n35=channel_title&ads.v35=Shout%21%20Movies&ads.n36=pos&ads.v36=midroll&ads.n37=channel_brand_id&ads.v37=AMDB013648&ads.n38=did&ads.v38=&ads.n39=content_custom_3_param&ads.v39=channel&ads.n40=ua&ads.v40=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n41=content_custom_2_param&ads.v41=AMDB013648&ads.n42=content_livestream&ads.v42=1&ads.n43=gpp&ads.v43=&ads.n44=content_provider&ads.v44=shout-movies&ads.n45=device_type&ads.v45=&ads.n46=content_custom_1_param&ads.v46=81229C1A-6D45-43AB-8E20-6991B800F08D&ads.n47=channel_name&ads.v47=Shout%21%20Movies&ads.n48=app_store_url&ads.v48=&ads.n49=gpp_sid&ads.v49=&ads.n50=app_name&ads.v50=&ads.n51=ip&ads.v51=86.48.9.131&ads.n52=channel_corp&ads.v52=Shout%21%20Factory%20LLC&ads.n53=channel_language&ads.v53=en&ads.n54=app_version&ads.v54=0.0.0&ads.n55=h&ads.v55=1080&ads.n56=network_name&ads.v56=shout-movies&ads.n57=cust_devicename&ads.v57=desktop_web&ads.n58=device_model&ads.v58=
-
+
+
 
 #EXTINF:-1 group-title="Film",Sparkle Movies (AU)
 https://candlelightmedia-sparklemovies-1-au.lg.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Film",FilmGold (1080p)
-https://mainstreamfilmgold-rakuten.amagi.tv/playlist.m3u8
+https://mainstreamfilmgold-rakuten.amagi.tv/playlist.m3u8
+
+
 
 #EXTINF:-1 group-title="Film" tvg-logo="https://i.ibb.co/3v8W06Q/rakutenfilms.png",RAKUTEN COMEDY FILMS
 https://cc9f70371e7144e7acae4de8b5832d7a.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6183/master.m3u8
 
 #EXTINF:-1 group-title="Film" tvg-logo="https://i.ibb.co/3v8W06Q/rakutenfilms.png",RAKUTEN DRAMA FILMS
-https://f396f4db84a54f7bb496b2541477b626.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6095/master.m3u8
+https://f396f4db84a54f7bb496b2541477b626.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6095/master.m3u8
+
 
 #EXTINF:-1 group-title="Film" tvg-logo="https://i.ibb.co/3v8W06Q/rakutenfilms.png",RAKUTEN TOP FILMS
-https://93ed06eba1ef4cf783b66dc6ea7c4f28.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5986/master.m3u8
+https://93ed06eba1ef4cf783b66dc6ea7c4f28.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5986/master.m3u8
+
 
 #EXTINF:-1 group-title="Film",Rakuten TV Viki Europe (720p)
 https://newidco-rakutenviki-2-eu.rakuten.wurl.tv/playlist.m3u8
@@ -181,14 +185,17 @@ https://run-th-br-lgchannels.otteravision.com/run/th_br/th_br.m3u8
 https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
 
 #EXTINF:-1 group-title="Film",Rifftrax
-https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991106
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991106
+
 
 #EXTINF:-1 group-title="Film",LoL TV
-https://streams2.sofast.tv/ptnr-yupptv/title-LOL-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fc63d5fd-b50e-4d3e-abdf-697d9b6cbf70/manifest.m3u8
+https://streams2.sofast.tv/ptnr-yupptv/title-LOL-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fc63d5fd-b50e-4d3e-abdf-697d9b6cbf70/manifest.m3u8
+
 
 #EXTINF:-1 group-title="Film",Noovo Cinéma (1080p)
 https://dk4ogs46bjxcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xr1ct045l70mz/Noovo_Cinema.m3u8
-
+
+
 #EXTINF:-1 group-title="Film",Spark TV Light & Love
 https://2a41c39edb1543cd889f15c01c180124.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Vizio_SparkTV/playlist.m3u8?ads.wurl_channel=939&ads.wurl_name=SparkTV&ads.coppa=0&ads.psid=%7bADID%7d&ads.targetopt=%7bTARGETOPT%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.ifa_type=%7bIFATYPE%7d&ads.lmt=%7bLMT%7d&ads.app_bundle=%7bAPP_BUNDLE%7d&ads.app_name=%7bAPP_NAME%7d&ads.app_store_url=%7bAPP_STORE_URL%7d&ads.url=%7bDOMAIN%7d&ads.w=%7bWIDTH%7d&ads.h=%7bHEIGHT%7d&ads.device_make=%7bDEVICE_MAKE%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzk5MzY0NDY4N30
 
@@ -200,7 +207,8 @@ https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
 
 #EXTINF:-1 tvg-id="90sThrowback.us@SD" tvg-logo="https://i.imgur.com/KoGko6M.png" group-title="Film",90s Throwback
 https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
-
+
+
 
 #EXTINF:-1 tvg-id="BETPlutoTV.de@GB" tvg-logo="https://images.pluto.tv/channels/604f8f8622166000071a929f/colorLogoPNG.png" group-title="Film",BET Pluto TV
 https://jmp2.uk/plu-604f8f8622166000071a929f.m3u8
@@ -214,7 +222,8 @@ https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8
 #EXTINF:-1 tvg-id="CCPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG.png" group-title="Film",CC Pluto TV
 https://jmp2.uk/plu-5d4947590ba40f75dc29c26b.m3u8
 
-==========
+==========
+
 
 #EXTINF:-1 group-title="Pengetahuan",Adventure Earth (720p)
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
@@ -226,7 +235,8 @@ https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
 https://travelxp-travelxp-1-nz.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Pengetahuan",Wonder
-https://lds-wonder-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lds-wonder-rakuten/CDN/master.m3u8
+https://lds-wonder-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lds-wonder-rakuten/CDN/master.m3u8
+
 
 #EXTINF:-1 group-title="Pengetahuan",Homes Under Hammer (720p)
 https://all3media-homes-under-the-hammer-1-gb.rakuten.wurl.tv/playlist.m3u8
@@ -269,7 +279,8 @@ https://failarmy-international-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Lucu",Noovo Comédies (1080p)
 https://d2s8iafdyzconc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6x2p3ho0vw00a/Noovo_Comedies_Home.m3u8
 
-=====Olah Raga=====
+=====Olah Raga=====
+
 
 #EXTINF:-1 group-title="Olah Raga",Redbull tv
 https://rbmn-live.akamaized.net:443/hls/live/590964/BoRB-AT/master.m3u8
