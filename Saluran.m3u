@@ -15,7 +15,8 @@ https://ncdn.telewebion.ir/quran/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD" group-title="Religi",Makkah TV (720p)
 http://m.live.net.sa:1935/live/quran/gmswf.m3u8
-#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD" group-title="Religi",Al Quran Al Kareem TV (1080p)
+
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD",Al Quran Al Kareem TV (1080p)
 https://m3u8-byte.alwaysdata.net/live/7.m3u8
 
 #EXTINF:-1 group-title="Religi",Sharjah Radio Quran
