@@ -25,7 +25,7 @@ https://m3u8-byte.alwaysdata.net/live/7.m3u8
 #EXTINF:-1 group-title="Religi",Sharjah Radio Quran
 https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png" group-title="Religious",Al Sunnah Al Nabawiyah TV (1080p)
+#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png" group-title="Religi",Al Sunnah Al Nabawiyah TV (1080p)
 https://aloula-redirect.vercel.app/6/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.indihometv.com/logo_rodjatv_big1.png" group-title="Religi", Rodja TV
