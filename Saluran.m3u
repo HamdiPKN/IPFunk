@@ -13,7 +13,7 @@ https://ktvlive.online/stream/hls/ch1.m3u8
 #EXTINF:-1 tvg-id="QuranTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" group-title="Religi",Quran
 https://ncdn.telewebion.ir/quran/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD",Al Quran Al Kareem TV (720p)
+#EXTINF:Religi tvg-id="AlQuranAlKareemTV.sa@SD",Al Quran Al Kareem TV (720p)
 http://m.live.net.sa:1935/live/quran/gmswf.m3u8
 
 #EXTINF:-1 group-title="Religi",Sharjah Radio Quran
