@@ -5,7 +5,7 @@ http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist.m3u8
 http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b628000.m3u8
 #EXTINF:-1 group-title="Austria",(AT) wetter.tv
 http://streaming.meteonews.net/hls/stream.m3u8
-#EXTINF:-1 group-title="RUS_EXCCP 1",.Black
+#EXTINF:-1 group-title="RUS_EXCCP 1",.Black 
 http://158.101.222.193:88/georgia_play.php?id=black
 #EXTINF:-1 group-title="*WORLD_TV MIX",| LOVE THE PLANET |
 https://amg01821-lovetvchannels-lovetheplanetsp-tivify-tivify-vycsr.amagi.tv/1080p/index.m3u8
